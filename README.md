@@ -1,0 +1,2 @@
+# Termux-Gui-disable
+Termex
